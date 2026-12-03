@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myat Thin Htet | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <h1 class="site-brand">
+                <a href="index.html">MY PORTFOLIO</a>
+            </h1>
+            <div class="site-header__actions">
+                <nav class="site-nav" aria-label="メインナビゲーション">
+                    <a href="#about" class="nav--active">About</a>
+                    <a href="website.html">Web</a>
+                    <a href="banner.html">Banner</a>
+                    <a href="graphic.html">Graphic</a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language switch">
+                    <button type="button" class="lang-switch__btn is-active" data-lang="ja"
+                        aria-pressed="true">JP</button>
+                    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about" class="reveal">
+            <div class="hero">
+                <div class="hero__text">
+                    <p class="hero__eyebrow">Graphic &amp; Web Designer</p>
+                    <h2 class="hero__title" data-i18n-html="hero.title">
+                        だれにとっても使いやすく、<br>
+                        <span>見る人にやさしい</span>デザインを。
+                    </h2>
+                    <p class="hero__bio" data-i18n="hero.bio">
+                        私はミャンマー出身で、今は日本で生活しながら日本語を勉強しています。同時に、Webデザイナーとして働けるようになるために、デザインの勉強もがんばっています。将来は、私が学んだスキルを使って、だれにとっても使いやすく、見る人にやさしいと感じてもらえるWEBサイトを作りたいです。とくに、困っている人の力になれるような、わかりやすいデザインを作れるデザイナーになることが目標です。
+                    </p>
+                    <div class="hero__meta-row">
+                        <span class="hero__meta-label">Skills</span>
+                        <div class="hero__skills-inline">
+                            <span>Figma</span>
+                            <span>Adobe XD</span>
+                            <span>Photoshop</span>
+                            <span>Illustrator</span>
+                            <span>HTML / CSS</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                    <div class="hero__actions">
+                        <a class="btn-minimal" href="#works" data-i18n="hero.ctaWorks">Works を見る ↓</a>
+                        <a class="link-subtle" href="graphic.html" data-i18n="hero.ctaGraphic">パンフレット・Graphic へ →</a>
+                    </div>
+                </div>
+
+                <div class="hero__portrait">
+                    <div class="hero__portrait-frame">
+                        <img src="images/profile-photo.png" alt="ノートパソコンに向かって笑顔で作業しているプロフィール写真">
+                    </div>
+                    <div class="hero__portrait-caption">
+                        <span class="hero__portrait-name">Myat Thin Htet</span>
+                        <span class="hero__portrait-role">Based in Japan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="works" class="reveal">
+            <div class="section-head">
+                <div class="section-head__left">
+                    <span class="section-head__num">01</span>
+                    <h2 class="section-head__title">Web Design</h2>
+                    <span class="section-head__sub" data-i18n="home.web.sub">LP・ECサイト・予約サイト・ポートフォリオ</span>
+                </div>
+                <a class="view-all" href="website.html" data-i18n="home.web.viewAll">View all (6) →</a>
+            </div>
+            <div class="gallery-grid gallery-grid--three">
+                <a class="gallery-item" href="website.html">
+                    <div class="gallery-item__stage">
+                        <img src="images/lumiere-cafe-web.jpg" alt="Lumière Café コーポレートサイト">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.web.lumiere.title">Lumière Café　LP</h3>
+                            <p class="gallery-item__meta" data-i18n="home.web.lumiere.meta">LP / レスポンシブデザイン</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+                <a class="gallery-item" href="website.html">
+                    <div class="gallery-item__stage">
+                        <img src="images/komugi-biyori-web.jpg" alt="KOMUGI BIYORI ベーカリーサイト">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title">KOMUGI BIYORI</h3>
+                            <p class="gallery-item__meta" data-i18n="home.web.komugi.meta">ベーカリー / ファーストビュー</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+                <a class="gallery-item" href="website.html">
+                    <div class="gallery-item__stage">
+                        <img src="images/aura-luxy-web.png" alt="Aura Luxy Skin ECサイト">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.web.auraLuxy.title">Aura Luxy Skin　ECサイト
+                            </h3>
+                            <p class="gallery-item__meta" data-i18n="home.web.auraLuxy.meta">ECサイト / UI設計</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-head">
+                <div class="section-head__left">
+                    <span class="section-head__num">02</span>
+                    <h2 class="section-head__title">Banner Design</h2>
+                    <span class="section-head__sub" data-i18n="home.banner.sub">SNS投稿・Webヒーロー・販促バナー</span>
+                </div>
+                <a class="view-all" href="banner.html" data-i18n="home.banner.viewAll">View all (3) →</a>
+            </div>
+            <div class="gallery-grid gallery-grid--banner">
+                <a class="gallery-item" href="banner.html">
+                    <div class="gallery-item__stage gallery-item__stage--square">
+                        <img src="images/lumiere-cafe-sns.jpg" alt="Lumière Café SNSバナー">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.banner.lumiere.title">Lumière Café　SNSバナー
+                            </h3>
+                            <p class="gallery-item__meta" data-i18n="home.banner.lumiere.meta">Instagram投稿用 / 1080 ×
+                                1080 px</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+                <a class="gallery-item" href="banner.html">
+                    <div class="gallery-item__stage gallery-item__stage--banner16x9">
+                        <img src="images/kaga-yui-banner.png" alt="着物レンタル 加賀結衣 バナー">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.banner.kaga.title">加賀結衣　レンタルバナー</h3>
+                            <p class="gallery-item__meta" data-i18n="home.banner.kaga.meta">チラシ・販促バナー / 和風デザイン</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+                <a class="gallery-item gallery-item--wide" href="banner.html">
+                    <div class="gallery-item__stage gallery-item__stage--wide">
+                        <img src="images/pure-skin-banner-clean.png" alt="Pure Skin Webバナー">
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.banner.pure.title">Pure Skin　Web バナー</h3>
+                            <p class="gallery-item__meta" data-i18n="home.banner.pure.meta">Webサイト ヒーローバナー</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-head">
+                <div class="section-head__left">
+                    <span class="section-head__num">03</span>
+                    <h2 class="section-head__title">Graphic &amp; Print</h2>
+                    <span class="section-head__sub" data-i18n="home.graphic.sub">パンフレット・ブランドビジュアル・メニュー表</span>
+                </div>
+                <a class="view-all" href="graphic.html" data-i18n="home.graphic.viewAll">View all (3) →</a>
+            </div>
+            <div class="gallery-grid">
+                <a class="gallery-item gallery-item--horizontal" href="graphic.html">
+                    <div class="gallery-item__stage">
+                        <img src="images/school-guide-pamphlet.jpg" alt="大阪医療秘書福祉＆IT専門学校 学校案内パンフレット">
+                    </div>
+                    <div class="gallery-item__side-body">
+                        <div>
+                            <span class="gallery-item__side-tag">School Guide 2027</span>
+                            <h3 class="gallery-item__title" data-i18n="home.graphic.school.title">大阪医療秘書福祉＆IT専門学校　パンフレット
+                            </h3>
+                            <p class="gallery-item__meta" data-i18n="home.graphic.school.meta">学校案内パンフレット / 表紙デザイン</p>
+                            <p class="gallery-item__side-desc" data-i18n="home.graphic.school.desc">
+                                爽やかなブルーと曲線ラインで、学びの楽しさと将来へのワクワク感を表現した表紙デザイン。</p>
+                        </div>
+                        <div class="gallery-item__side-foot">
+                            <span data-i18n="common.viewDetails">詳細を見る</span>
+                            <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                        </div>
+                    </div>
+                </a>
+                <a class="gallery-item gallery-item--horizontal" href="graphic.html">
+                    <div class="gallery-item__stage">
+                        <img src="images/aura-luxy-menu.png" alt="Aura Luxy Skin メニューデザイン">
+                    </div>
+                    <div class="gallery-item__side-body">
+                        <div>
+                            <span class="gallery-item__side-tag">Salon Menu / A4</span>
+                            <h3 class="gallery-item__title" data-i18n="home.graphic.menu.title">Aura Luxy Skin　メニュー</h3>
+                            <p class="gallery-item__meta" data-i18n="home.graphic.menu.meta">サロンメニュー表 / A4サイズ</p>
+                            <p class="gallery-item__side-desc" data-i18n="home.graphic.menu.desc">
+                                ゴールドとホワイトを基調に、施術内容・料金・予約導線までを1枚に整理したメニュー表。</p>
+                        </div>
+                        <div class="gallery-item__side-foot">
+                            <span data-i18n="common.viewDetails">詳細を見る</span>
+                            <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                        </div>
+                    </div>
+                </a>
+                <a class="gallery-item gallery-item--wide" href="graphic.html">
+                    <div class="gallery-item__stage gallery-item__stage--pair">
+                        <div class="gallery-pair-side">
+                            <span class="work-pair-item__badge" data-i18n="common.frontBadge">1枚目（表）</span>
+                            <img src="images/aura-luxe-skin.png" alt="AURA LUXE SKIN ブランドグラフィック 1枚目（表）">
+                        </div>
+                        <div class="gallery-pair-side">
+                            <span class="work-pair-item__badge" data-i18n="common.backBadge">2枚目（裏）</span>
+                            <img src="images/aura-luxe-skin-2.jpg" alt="AURA LUXE SKIN ブランドグラフィック 2枚目（裏）">
+                        </div>
+                    </div>
+                    <div class="gallery-item__caption">
+                        <div>
+                            <h3 class="gallery-item__title" data-i18n="home.graphic.auraBrand.title">AURA LUXE
+                                SKIN　ブランドグラフィック</h3>
+                            <p class="gallery-item__meta" data-i18n="home.graphic.auraBrand.meta">ブランドビジュアル / 表・裏
+                                2枚組（3パネル構成）</p>
+                        </div>
+                        <span class="gallery-item__arrow" aria-hidden="true">→</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <div class="closing-strip reveal">
+            <p class="closing-strip__text" data-i18n="home.closingText">各カテゴリページでは、制作の意図や拡大プレビューをご覧いただけます。</p>
+            <div class="closing-strip__links">
+                <a class="closing-strip__link" href="website.html">Web (6) →</a>
+                <a class="closing-strip__link" href="banner.html">Banner (3) →</a>
+                <a class="closing-strip__link" href="graphic.html">Graphic (3) →</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <span>&copy; 2026 My Portfolio — Myat Thin Htet</span>
+            <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+                <a href="#about">About</a>
+                <a href="website.html">Web</a>
+                <a href="banner.html">Banner</a>
+                <a href="graphic.html">Graphic</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

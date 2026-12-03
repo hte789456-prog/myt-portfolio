@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web | My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <h1 class="site-brand">
+                <a href="index.html">MY PORTFOLIO</a>
+            </h1>
+            <div class="site-header__actions">
+                <nav class="site-nav" aria-label="メインナビゲーション">
+                    <a href="index.html#about">About</a>
+                    <a href="website.html" class="nav--active">Web</a>
+                    <a href="banner.html">Banner</a>
+                    <a href="graphic.html">Graphic</a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language switch">
+                    <button type="button" class="lang-switch__btn is-active" data-lang="ja"
+                        aria-pressed="true">JP</button>
+                    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-top">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="page-header">
+                <div>
+                    <p class="page-header__eyebrow">Works 01</p>
+                    <h2 class="page-header__title">Web Design</h2>
+                    <p class="page-header__desc" data-i18n="web.headerDesc">LP・ECサイト・予約サイト・ポートフォリオのUI/Webデザイン制作実績です。</p>
+                </div>
+                <span class="page-header__count">6 Works</span>
+            </div>
+        </div>
+
+        <section>
+            <div class="work-list">
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Lumière Café コーポレートサイトを拡大表示">
+                        <img src="images/lumiere-cafe-web.jpg" alt="Lumière Café コーポレートサイトのモックアップ。クリーム色と温かみのあるデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">01</span>
+                        <h3 class="work-card__title" data-i18n="web.01.title">Lumière Café　コーポレートサイト</h3>
+                        <p class="work-card__meta" data-i18n="web.01.meta">LP / レスポンシブデザイン</p>
+                        <p class="work-card__desc" data-i18n="web.01.desc">
+                            カフェのブランドイメージに合わせた上品なLPデザイン。メニュー紹介、店舗情報、予約フォームを1ページにまとめ、スマートフォンでも快適に閲覧できるレスポンシブ設計で制作しました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Figma</span>
+                            <span class="work-card__tag">HTML / CSS</span>
+                            <span class="work-card__tag" data-i18n="tag.responsive">レスポンシブ</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="KOMUGI BIYORI ベーカリーサイトを拡大表示">
+                        <img src="images/komugi-biyori-web.jpg"
+                            alt="KOMUGI BIYORI ベーカリー＆焼き菓子Webサイトのファーストビュー。自然光の差し込む木目調の店内にパンが並ぶデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">02</span>
+                        <h3 class="work-card__title" data-i18n="web.02.title">KOMUGI BIYORI　ベーカリーサイト</h3>
+                        <p class="work-card__meta" data-i18n="web.02.meta">コーポレートサイト / ファーストビュー設計</p>
+                        <p class="work-card__desc" data-i18n="web.02.desc">焼きたてパンと焼き菓子のお店「KOMUGI
+                            BIYORI」のWebサイトデザイン。自然光が差し込む木目調の店内写真と視認性の高いタイポグラフィを組み合わせ、温もりと居心地の良さが伝わるファーストビューに仕上げました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag" data-i18n="tag.webDesign">Webデザイン</span>
+                            <span class="work-card__tag" data-i18n="tag.heroView">ファーストビュー</span>
+                            <span class="work-card__tag" data-i18n="tag.bakery">ベーカリー</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Aura Luxy Skin ECサイトデザインを拡大表示">
+                        <img src="images/aura-luxy-web.png" alt="Aura Luxy Skin ECサイトのモックアップ。ピンクベージュのエレガントなデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">03</span>
+                        <h3 class="work-card__title" data-i18n="web.03.title">Aura Luxy Skin　ECサイトデザイン</h3>
+                        <p class="work-card__meta" data-i18n="web.03.meta">ECサイト / 商品一覧・詳細ページ</p>
+                        <p class="work-card__desc" data-i18n="web.03.desc">
+                            ラグジュアリースキンケアブランドのECサイトUIデザイン。商品一覧のフィルタリング機能、詳細ページの成分表示、カート画面までの導線設計をFigmaでプロトタイプ化しました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Figma</span>
+                            <span class="work-card__tag" data-i18n="tag.uiDesign">UI設計</span>
+                            <span class="work-card__tag">EC</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="着物レンタル 加賀結衣 予約サイトを拡大表示">
+                        <img src="images/kaga-yui-web.jpg" alt="着物レンタル加賀結衣の予約サイトモックアップ。赤と白の和モダンデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">04</span>
+                        <h3 class="work-card__title" data-i18n="web.04.title">着物レンタル 加賀結衣　予約サイト</h3>
+                        <p class="work-card__meta" data-i18n="web.04.meta">予約サイト / モバイルファースト</p>
+                        <p class="work-card__desc" data-i18n="web.04.desc">
+                            着物レンタルサービスの予約特化サイト。和のテイストを取り入れつつモダンなUIで、プラン選択から予約完了までスムーズに進められる導線を設計しました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">XD</span>
+                            <span class="work-card__tag" data-i18n="tag.mobileFirst">モバイルファースト</span>
+                            <span class="work-card__tag" data-i18n="tag.bookingUi">予約UI</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Pure Skin ECサイトを拡大表示">
+                        <img src="images/pure-skin-web.jpg" alt="Pure Skin スキンケアECサイトのモックアップ。セージグリーンと白のナチュラルなデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">05</span>
+                        <h3 class="work-card__title" data-i18n="web.05.title">Pure Skin　ECサイト</h3>
+                        <p class="work-card__meta" data-i18n="web.05.meta">ECサイト / カタログ・絞り込みUI</p>
+                        <p class="work-card__desc" data-i18n="web.05.desc">
+                            ボタニカルスキンケアブランドのオンラインストアデザイン。カテゴリ・肌質・成分・価格帯の左サイドバー絞り込みと、清潔感のある商品グリッドで選びやすい買い物体験を目指しました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Figma</span>
+                            <span class="work-card__tag">EC</span>
+                            <span class="work-card__tag" data-i18n="tag.uiDesign">UI設計</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button"
+                        aria-label="MYAT THIN HTET ポートフォリオサイトを拡大表示">
+                        <img src="images/myat-portfolio-web.png" alt="MYAT THIN HTET ポートフォリオサイト。グリーンを基調としたクリーンなデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">06</span>
+                        <h3 class="work-card__title" data-i18n="web.06.title">MYAT THIN HTET　ポートフォリオサイト</h3>
+                        <p class="work-card__meta" data-i18n="web.06.meta">ポートフォリオ / レスポンシブデザイン</p>
+                        <p class="work-card__desc" data-i18n="web.06.desc">Graphic &amp; Web
+                            Designerのポートフォリオサイト。グリーンとホワイトを基調にした清潔感のあるデザインで、About・Skill・Works・Contactの4セクション構成にまとめました。
+                        </p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">HTML / CSS</span>
+                            <span class="work-card__tag" data-i18n="tag.portfolio">ポートフォリオ</span>
+                            <span class="work-card__tag" data-i18n="tag.responsive">レスポンシブ</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="category-pager">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="category-pager__links">
+                <a class="view-all" href="banner.html" data-i18n="common.viewBanner">Banner を見る →</a>
+                <a class="view-all" href="graphic.html" data-i18n="common.viewGraphic">Graphic を見る →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <span>&copy; 2026 My Portfolio — Myat Thin Htet</span>
+            <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+                <a href="index.html#about">About</a>
+                <a href="website.html">Web</a>
+                <a href="banner.html">Banner</a>
+                <a href="graphic.html">Graphic</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic | My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <h1 class="site-brand">
+                <a href="index.html">MY PORTFOLIO</a>
+            </h1>
+            <div class="site-header__actions">
+                <nav class="site-nav" aria-label="メインナビゲーション">
+                    <a href="index.html#about">About</a>
+                    <a href="website.html">Web</a>
+                    <a href="banner.html">Banner</a>
+                    <a href="graphic.html" class="nav--active">Graphic</a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language switch">
+                    <button type="button" class="lang-switch__btn is-active" data-lang="ja"
+                        aria-pressed="true">JP</button>
+                    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-top">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="page-header">
+                <div>
+                    <p class="page-header__eyebrow">Works 03</p>
+                    <h2 class="page-header__title">Graphic &amp; Print</h2>
+                    <p class="page-header__desc" data-i18n="graphic.headerDesc">
+                        学校案内パンフレット、ブランドビジュアル、サロンメニュー表などのグラフィック制作実績です。</p>
+                </div>
+                <span class="page-header__count">3 Works</span>
+            </div>
+        </div>
+
+        <section>
+            <div class="work-list">
+
+                <article class="work-card work-card--portrait reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="大阪医療秘書福祉＆IT専門学校 パンフレットを拡大表示">
+                        <img src="images/school-guide-pamphlet.jpg"
+                            alt="学校法人 三幸学園 大阪医療秘書福祉＆IT専門学校 WEBデザイン・ITプログラム科 SCHOOL GUIDE 2027 パンフレット表紙">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">01</span>
+                        <h3 class="work-card__title" data-i18n="graphic.01.title">大阪医療秘書福祉＆IT専門学校　パンフレット</h3>
+                        <p class="work-card__meta" data-i18n="graphic.01.meta">学校案内パンフレット / WEBデザイン・ITプログラム科</p>
+                        <p class="work-card__desc" data-i18n="graphic.01.desc">「好きから始まる、未来につながる学び。」をテーマに制作した学校案内（SCHOOL
+                            GUIDE
+                            2027）の表紙デザイン。爽やかなブルーとゴールドの曲線ラインをベースに、授業風景や学生の写真をバランスよく配置し、親しみやすさと将来へのワクワク感が伝わるレイアウトに仕上げました。
+                        </p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag" data-i18n="tag.brochure">パンフレット</span>
+                            <span class="work-card__tag" data-i18n="tag.schoolGuide">学校案内</span>
+                            <span class="work-card__tag" data-i18n="tag.layout">レイアウト設計</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card work-card--pair-wide reveal">
+                    <div class="work-card__media work-card__media--pair">
+                        <div class="work-pair-item" tabindex="0" role="button" data-label-key="common.frontBadge"
+                            data-label="1枚目（表）" aria-label="AURA LUXE SKIN ブランドグラフィック 1枚目を拡大表示">
+                            <span class="work-pair-item__badge" data-i18n="common.frontBadge">1枚目（表）</span>
+                            <img src="images/aura-luxe-skin.png"
+                                alt="AURA LUXE SKIN ブランドグラフィック 1枚目（表）。ナチュラルビューティーをテーマにした3パネルのデザイン">
+                            <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                        </div>
+                        <div class="work-pair-item" tabindex="0" role="button" data-label-key="common.backBadge"
+                            data-label="2枚目（裏）" aria-label="AURA LUXE SKIN ブランドグラフィック 2枚目を拡大表示">
+                            <span class="work-pair-item__badge" data-i18n="common.backBadge">2枚目（裏）</span>
+                            <img src="images/aura-luxe-skin-2.jpg"
+                                alt="AURA LUXE SKIN ブランドグラフィック 2枚目（裏）。10%OFFクーポンやスタッフ案内をまとめた3カラムデザイン">
+                            <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                        </div>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">02</span>
+                        <h3 class="work-card__title" data-i18n="graphic.02.title">AURA LUXE SKIN　ブランドグラフィック</h3>
+                        <p class="work-card__meta" data-i18n="graphic.02.meta">ブランドビジュアル　3パネル構成（表・裏 2枚組）</p>
+                        <p class="work-card__desc" data-i18n="graphic.02.desc">
+                            スキンケアブランドのビジュアルアイデンティティとして制作。表面ではナチュラルビューティーの世界観を、裏面では10%OFFクーポンやスタッフ紹介など来店・購入につながる導線を、ゴールドのリボンとボタニカルな統一デザインでまとめました。
+                        </p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Photoshop</span>
+                            <span class="work-card__tag" data-i18n="tag.branding">ブランディング</span>
+                            <span class="work-card__tag" data-i18n="tag.pairSet">表・裏セット</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card work-card--portrait reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Aura Luxy Skin メニューデザインを拡大表示">
+                        <img src="images/aura-luxy-menu.png" alt="Aura Luxy Skin フェイシャルトリートメントメニュー。ゴールドとホワイトの高級感あるデザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">03</span>
+                        <h3 class="work-card__title" data-i18n="graphic.03.title">Aura Luxy Skin　メニューデザイン</h3>
+                        <p class="work-card__meta" data-i18n="graphic.03.meta">サロンメニュー / A4</p>
+                        <p class="work-card__desc" data-i18n="graphic.03.desc">
+                            フェイシャルサロンのメニュー表デザイン。ゴールドとホワイトを基調に、商品写真を効果的に配置。トリートメント内容・料金・スキンケアメニュー・予約導線までを1枚に整理しました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Photoshop</span>
+                            <span class="work-card__tag" data-i18n="tag.menuDesign">メニュー表</span>
+                            <span class="work-card__tag" data-i18n="tag.salon">サロン</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="category-pager">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="category-pager__links">
+                <a class="view-all" href="website.html" data-i18n="common.viewWeb">Web を見る →</a>
+                <a class="view-all" href="banner.html" data-i18n="common.viewBanner">Banner を見る →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <span>&copy; 2026 My Portfolio — Myat Thin Htet</span>
+            <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+                <a href="index.html#about">About</a>
+                <a href="website.html">Web</a>
+                <a href="banner.html">Banner</a>
+                <a href="graphic.html">Graphic</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

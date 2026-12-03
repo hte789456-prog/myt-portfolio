@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner | My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <h1 class="site-brand">
+                <a href="index.html">MY PORTFOLIO</a>
+            </h1>
+            <div class="site-header__actions">
+                <nav class="site-nav" aria-label="メインナビゲーション">
+                    <a href="index.html#about">About</a>
+                    <a href="website.html">Web</a>
+                    <a href="banner.html" class="nav--active">Banner</a>
+                    <a href="graphic.html">Graphic</a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language switch">
+                    <button type="button" class="lang-switch__btn is-active" data-lang="ja"
+                        aria-pressed="true">JP</button>
+                    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-top">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="page-header">
+                <div>
+                    <p class="page-header__eyebrow">Works 02</p>
+                    <h2 class="page-header__title">Banner Design</h2>
+                    <p class="page-header__desc" data-i18n="banner.headerDesc">SNS投稿画像、Webヒーローバナー、販促向けビジュアルバナーの制作実績です。
+                    </p>
+                </div>
+                <span class="page-header__count">3 Works</span>
+            </div>
+        </div>
+
+        <section>
+            <div class="work-list">
+
+                <article class="work-card work-card--square reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Lumière Café SNSバナーを拡大表示">
+                        <img src="images/lumiere-cafe-sns.jpg" alt="Lumière CaféのSNSバナー。新メニューのアイスカフェラテを紹介する正方形の投稿画像">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">01</span>
+                        <h3 class="work-card__title" data-i18n="banner.01.title">Lumière Café　SNSバナー</h3>
+                        <p class="work-card__meta" data-i18n="banner.01.meta">Instagram投稿用　1080 × 1080 px</p>
+                        <p class="work-card__desc" data-i18n="banner.01.desc">
+                            カフェの新メニュー「アイスカフェラテ」の告知用に制作したSNS投稿バナー。ブランドの上品な世界観を意識した配色とレイアウトで、視認性の高いデザインに仕上げました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Photoshop</span>
+                            <span class="work-card__tag">SNS</span>
+                            <span class="work-card__tag">Instagram</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card work-card--banner-wide reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="Pure Skin Web バナーを拡大表示">
+                        <img src="images/pure-skin-banner-clean.png"
+                            alt="Pure Skin スキンケアブランドのウェブバナー。天然由来成分100%を訴求するヒーローバナー">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">02</span>
+                        <h3 class="work-card__title" data-i18n="banner.02.title">Pure Skin　Web バナー</h3>
+                        <p class="work-card__meta" data-i18n="banner.02.meta">Webサイト　ヒーローバナー</p>
+                        <p class="work-card__desc" data-i18n="banner.02.desc">
+                            スキンケアブランドのトップページ用ヒーローバナー。天然由来成分100%というブランドの強みを、クリーンでナチュラルなビジュアルと共に訴求するデザインです。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Photoshop</span>
+                            <span class="work-card__tag">Web</span>
+                            <span class="work-card__tag" data-i18n="tag.heroBanner">ヒーローバナー</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__media" tabindex="0" role="button" aria-label="着物レンタル 加賀結衣 バナーを拡大表示">
+                        <img src="images/kaga-yui-banner.png" alt="着物レンタル 加賀結衣のバナー。赤を基調とした和風デザイン">
+                        <span class="work-card__zoom-hint" data-i18n="common.zoomHint">🔍 拡大表示</span>
+                    </div>
+                    <div class="work-card__info">
+                        <span class="work-card__index">03</span>
+                        <h3 class="work-card__title" data-i18n="banner.03.title">着物レンタル 加賀結衣　バナー</h3>
+                        <p class="work-card__meta" data-i18n="banner.03.meta">チラシ・販促バナー</p>
+                        <p class="work-card__desc" data-i18n="banner.03.desc">
+                            着物レンタルサービスの販促用バナー。赤を基調とした和風の配色で、伝統的な美しさとモダンなレイアウトを両立させました。</p>
+                        <div class="work-card__tags">
+                            <span class="work-card__tag">Illustrator</span>
+                            <span class="work-card__tag" data-i18n="tag.promotion">販促</span>
+                            <span class="work-card__tag" data-i18n="tag.japaneseStyle">和風</span>
+                        </div>
+                        <div class="work-card__actions">
+                            <button type="button" class="work-card__preview-btn"
+                                data-i18n="common.previewBtn">プレビューを拡大</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="category-pager">
+            <a class="back" href="index.html" data-i18n="common.backTop">← Topへ戻る</a>
+            <div class="category-pager__links">
+                <a class="view-all" href="website.html" data-i18n="common.viewWeb">Web を見る →</a>
+                <a class="view-all" href="graphic.html" data-i18n="common.viewGraphic">Graphic を見る →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <span>&copy; 2026 My Portfolio — Myat Thin Htet</span>
+            <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+                <a href="index.html#about">About</a>
+                <a href="website.html">Web</a>
+                <a href="banner.html">Banner</a>
+                <a href="graphic.html">Graphic</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
